@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
         - name: Work A
-          run: echo "A starts" && sleep 20 echo "A done"
+          run: echo "A starts" && sleep 20 && echo "A done"
   job-b:
     runs-on: ubuntu-latest
     steps:

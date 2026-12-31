@@ -4,5 +4,5 @@ jobs:
     hello:
         runs-on: ubuntu-latest
         steps:
-            -name : say hello
+            - name : say hello
             run : echo "This pipeline is running "

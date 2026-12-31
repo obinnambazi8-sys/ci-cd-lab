@@ -1,8 +1,9 @@
 name: CI
-on : [push]
+on: [push]
 jobs:
-    hello:
-        runs-on: ubuntu-latest
-        steps:
-            - name : say hello
-            run : echo "This pipeline is running "
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+        - name: say hello
+          run: echo "This pipeline is running "
+            
